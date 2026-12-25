@@ -7,7 +7,7 @@ cask "fumes" do
   desc "Menu bar meter for Claude Code, Codex, and OpenCode Go usage"
   homepage "https://github.com/dbuwono/fumes"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "fumes.app"
 
