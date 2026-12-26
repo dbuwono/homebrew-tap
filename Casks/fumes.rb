@@ -1,6 +1,6 @@
 cask "fumes" do
-  version "0.1.1"
-  sha256 "a6a1cad924e7d0c548b0a4988c56e243c512fe1b259dd3eda99d5d2cb5f54c43"
+  version "0.1.2"
+  sha256 "d89998c6215fe12eda5d9fb0df79fde2cf9e9157a699e34d4b5863302a845225"
 
   url "https://github.com/dbuwono/fumes/releases/download/v#{version}/fumes.dmg"
   name "fumes"
@@ -10,6 +10,7 @@ cask "fumes" do
   depends_on macos: :ventura
 
   app "fumes.app"
+  binary "#{appdir}/fumes.app/Contents/MacOS/fumes"
 
   zap trash: [
     "~/.config/fumes",
