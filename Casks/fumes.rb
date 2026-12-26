@@ -1,6 +1,6 @@
 cask "fumes" do
-  version "0.1.0"
-  sha256 "97690d70c098d70010def5c6b49ea389a1128cb43701b11995a1438d1f60f5cc"
+  version "0.1.1"
+  sha256 "a6a1cad924e7d0c548b0a4988c56e243c512fe1b259dd3eda99d5d2cb5f54c43"
 
   url "https://github.com/dbuwono/fumes/releases/download/v#{version}/fumes.dmg"
   name "fumes"
